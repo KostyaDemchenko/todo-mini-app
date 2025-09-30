@@ -1,0 +1,511 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+public/
+  next.svg
+  vercel.svg
+src/
+  components/
+    AnimatedListItem.tsx
+  pages/
+    api/
+      hello.ts
+    _app.tsx
+    _document.tsx
+    index.tsx
+  styles/
+    globals.css
+  utils/
+    MessageGenerator.ts
+next-env.d.ts
+next.config.js
+package.json
+postcss.config.js
+README.md
+tailwind.config.js
+tsconfig.json
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="public/next.svg">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z"/><path fill="#000" d="M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.5 1.3-5.7 1.3-2 0-3.7-.4-5.3-1s-2.8-1.8-3.7-3.2c-.9-1.3-1.4-3-1.4-5h6c.1.8.3 1.6.7 2.2s1 1.2 1.6 1.5c.7.4 1.5.5 2.4.5 1 0 1.8-.2 2.4-.6a4 4 0 0 0 1.6-1.8c.3-.8.5-1.8.5-3V45.5zm30.9 9.1a4.4 4.4 0 0 0-2-3.3 7.5 7.5 0 0 0-4.3-1.1c-1.3 0-2.4.2-3.3.5-.9.4-1.6 1-2 1.6a3.5 3.5 0 0 0-.3 4c.3.5.7.9 1.3 1.2l1.8 1 2 .5 3.2.8c1.3.3 2.5.7 3.7 1.2a13 13 0 0 1 3.2 1.8 8.1 8.1 0 0 1 3 6.5c0 2-.5 3.7-1.5 5.1a10 10 0 0 1-4.4 3.5c-1.8.8-4.1 1.2-6.8 1.2-2.6 0-4.9-.4-6.8-1.2-2-.8-3.4-2-4.5-3.5a10 10 0 0 1-1.7-5.6h6a5 5 0 0 0 3.5 4.6c1 .4 2.2.6 3.4.6 1.3 0 2.5-.2 3.5-.6 1-.4 1.8-1 2.4-1.7a4 4 0 0 0 .8-2.4c0-.9-.2-1.6-.7-2.2a11 11 0 0 0-2.1-1.4l-3.2-1-3.8-1c-2.8-.7-5-1.7-6.6-3.2a7.2 7.2 0 0 1-2.4-5.7 8 8 0 0 1 1.7-5 10 10 0 0 1 4.3-3.5c2-.8 4-1.2 6.4-1.2 2.3 0 4.4.4 6.2 1.2 1.8.8 3.2 2 4.3 3.4 1 1.4 1.5 3 1.5 5h-5.8z"/></svg>
+</file>
+
+<file path="public/vercel.svg">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 283 64"><path fill="black" d="M141 16c-11 0-19 7-19 18s9 18 20 18c7 0 13-3 16-7l-7-5c-2 3-6 4-9 4-5 0-9-3-10-7h28v-3c0-11-8-18-19-18zm-9 15c1-4 4-7 9-7s8 3 9 7h-18zm117-15c-11 0-19 7-19 18s9 18 20 18c6 0 12-3 16-7l-8-5c-2 3-5 4-8 4-5 0-9-3-11-7h28l1-3c0-11-8-18-19-18zm-10 15c2-4 5-7 10-7s8 3 9 7h-19zm-39 3c0 6 4 10 10 10 4 0 7-2 9-5l8 5c-3 5-9 8-17 8-11 0-19-7-19-18s8-18 19-18c8 0 14 3 17 8l-8 5c-2-3-5-5-9-5-6 0-10 4-10 10zm83-29v46h-9V5h9zM37 0l37 64H0L37 0zm92 5-27 48L74 5h10l18 30 17-30h10zm59 12v10l-3-1c-6 0-10 4-10 10v15h-9V17h9v9c0-5 6-9 13-9z"/></svg>
+</file>
+
+<file path="src/components/AnimatedListItem.tsx">
+import { motion } from "framer-motion";
+import { ReactNode } from "react";
+
+let base = 4;
+let t = (d: number) => d * base;
+
+interface AnimatedListItemProps {
+  children: ReactNode;
+}
+
+export const AnimatedListItem: React.FC<AnimatedListItemProps> = ({
+  children,
+}) => {
+  return (
+    <motion.li
+      className="relative"
+      initial={{ height: 0, opacity: 0 }}
+      animate={{
+        height: "auto",
+        opacity: 1,
+        transition: {
+          type: "spring",
+          bounce: 0.3,
+          opacity: { delay: t(0.025) },
+        },
+      }}
+      exit={{ height: 0, opacity: 0 }}
+      transition={{
+        duration: t(0.15),
+        type: "spring",
+        bounce: 0,
+        opacity: { duration: t(0.03) },
+      }}
+    >
+      {children}
+    </motion.li>
+  );
+};
+</file>
+
+<file path="src/pages/api/hello.ts">
+// Next.js API route support: https://nextjs.org/docs/api-routes/introduction
+import type { NextApiRequest, NextApiResponse } from 'next'
+
+type Data = {
+  name: string
+}
+
+export default function handler(
+  req: NextApiRequest,
+  res: NextApiResponse<Data>
+) {
+  res.status(200).json({ name: 'John Doe' })
+}
+</file>
+
+<file path="src/pages/_app.tsx">
+import '@/styles/globals.css'
+import type { AppProps } from 'next/app'
+
+export default function App({ Component, pageProps }: AppProps) {
+  return <Component {...pageProps} />
+}
+</file>
+
+<file path="src/pages/_document.tsx">
+import { Html, Head, Main, NextScript } from 'next/document'
+
+export default function Document() {
+  return (
+    <Html lang="en">
+      <Head />
+      <body>
+        <Main />
+        <NextScript />
+      </body>
+    </Html>
+  )
+}
+</file>
+
+<file path="src/pages/index.tsx">
+import { useState, useEffect } from "react";
+import { AnimatePresence } from "framer-motion";
+import { MessageData } from "@/utils/MessageGenerator";
+import { AnimatedListItem } from "@/components/AnimatedListItem";
+import { Plus, Archive } from "lucide-react";
+
+export default function Home() {
+  return (
+    <main className="flex min-h-screen items-center justify-center bg-zinc-300">
+      <div className="h-[400px] w-full max-w-lg">
+        <EmailComponent />
+      </div>
+    </main>
+  );
+}
+
+const EmailComponent = () => {
+  const [messages, setMessages] = useState<MessageData[]>([]);
+  const [selectedMessages, setSelectedMessages] = useState<string[]>([]);
+  const [inputText, setInputText] = useState<string>("");
+
+  // Функции для работы с localStorage
+  const saveToLocalStorage = (messages: MessageData[]) => {
+    try {
+      localStorage.setItem('todo-messages', JSON.stringify(messages));
+    } catch (error) {
+      console.error('Ошибка сохранения в localStorage:', error);
+    }
+  };
+
+  const loadFromLocalStorage = (): MessageData[] => {
+    try {
+      const stored = localStorage.getItem('todo-messages');
+      return stored ? JSON.parse(stored) : [];
+    } catch (error) {
+      console.error('Ошибка загрузки из localStorage:', error);
+      return [];
+    }
+  };
+
+  // Загружаем данные при монтировании компонента
+  useEffect(() => {
+    const storedMessages = loadFromLocalStorage();
+    setMessages(storedMessages);
+  }, []);
+
+  // Сохраняем данные при изменении messages
+  useEffect(() => {
+    saveToLocalStorage(messages);
+  }, [messages]);
+
+  const addMessage = () => {
+    if (inputText.trim() === "") return;
+    
+    const newMessage: MessageData = {
+      id: Date.now().toString(), // Простой способ генерации ID
+      content: [inputText.trim(), "Завдання"] // Первый элемент - введенный текст, второй - категория
+    };
+
+    setMessages((prev) => {
+      return [...prev, newMessage];
+    });
+    
+    setInputText(""); // Очищаем инпут после добавления
+  };
+
+  const toggleMessage = (id: string) => {
+    if (selectedMessages.includes(id)) {
+      setSelectedMessages((prev) => {
+        return prev.filter((i) => i != id);
+      });
+    } else {
+      setSelectedMessages((prev) => {
+        return [...prev, id];
+      });
+    }
+  };
+
+  const archiveMessages = () => {
+    setMessages((prev) =>
+      prev.filter((message) => !selectedMessages.includes(message.id))
+    );
+    setSelectedMessages([]);
+  };
+
+  return (
+    <div className="bg-white rounded-xl">
+      <div className="flex flex-col gap-3 w-full border-b-zinc-100 border-b-[1px] p-4">
+        <div className="flex gap-2">
+          <input
+            type="text"
+            value={inputText}
+            onChange={(e) => setInputText(e.target.value)}
+            placeholder="Введіть текст завдання..."
+            className="flex-1 px-3 py-2 border border-zinc-300 rounded-md focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+            onKeyPress={(e) => {
+              if (e.key === 'Enter') {
+                addMessage();
+              }
+            }}
+          />
+          <button
+            className="w-12 h-12 flex items-center justify-center bg-emerald-500 text-white rounded-md hover:bg-emerald-600 disabled:bg-zinc-300 disabled:cursor-not-allowed transition-colors"
+            onClick={addMessage}
+            disabled={inputText.trim() === ""}
+            title="Додати завдання"
+          >
+            <Plus size={20} />
+          </button>
+        </div>
+        <div className="flex justify-end">
+          <button
+            className="w-10 h-10 flex items-center justify-center text-red-400 hover:text-red-500 hover:bg-red-50 rounded-md transition-colors"
+            onClick={archiveMessages}
+            title="Архівувати вибрані"
+          >
+            <Archive size={18} />
+          </button>
+        </div>
+      </div>
+      <div className="overflow-y-scroll px-3 py-2 max-h-[400px]">
+        <ul>
+          <AnimatePresence initial={false}>
+            {messages.length == 0 && (
+              <AnimatedListItem>
+                <h1 className="text-center font-semibold py-4 text-zinc-500">
+                  У вас поки немає завдань.
+                </h1>
+              </AnimatedListItem>
+            )}
+            {[...messages].reverse().map((message) => (
+              <AnimatedListItem key={message.id}>
+                <div className="py-0.5 transition">
+                  <button
+                    onClick={() => toggleMessage(message.id)}
+                    className={`flex flex-col w-full p-4 rounded-md transition-colors ${
+                      selectedMessages.includes(message.id)
+                        ? "bg-blue-400"
+                        : "bg-white"
+                    }`}
+                  >
+                    <p
+                      className={`font-medium transition-colors ${
+                        selectedMessages.includes(message.id)
+                          ? "text-white"
+                          : "text-zinc-600"
+                      }`}
+                    >
+                      {message.content[0]}
+                    </p>
+                    <span
+                      className={`text-sm transition-colors ${
+                        selectedMessages.includes(message.id)
+                          ? "text-zinc-100"
+                          : "text-zinc-400"
+                      }`}
+                    >
+                      {message.content[1]}
+                    </span>
+                  </button>
+                </div>
+              </AnimatedListItem>
+            ))}
+          </AnimatePresence>
+        </ul>
+      </div>
+    </div>
+  );
+};
+</file>
+
+<file path="src/styles/globals.css">
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+</file>
+
+<file path="src/utils/MessageGenerator.ts">
+import { v4 as uuid } from "uuid";
+
+let titles = [
+  ["Apple's newest iPhone is here", "Watch our July event"],
+  ["Your funds have been processed", "See your latest deposit online"],
+  ["This Week in Sports", "The finals are heating up"],
+  ["Changelog update", "Edge subroutines and more"],
+  ["React Hawaii is here!", "Time for fun in the sun"],
+];
+
+export interface MessageData {
+  id: string;
+  content: string[];
+}
+
+export const generateMessage = (): MessageData => {
+  return {
+    id: uuid(),
+    content: titles[Math.floor(Math.random() * titles.length)],
+  };
+};
+</file>
+
+<file path="next-env.d.ts">
+/// <reference types="next" />
+/// <reference types="next/image-types/global" />
+
+// NOTE: This file should not be edited
+// see https://nextjs.org/docs/basic-features/typescript for more information.
+</file>
+
+<file path="next.config.js">
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+}
+
+module.exports = nextConfig
+</file>
+
+<file path="package.json">
+{
+  "name": "framer-motion-animated-list",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@types/node": "20.2.5",
+    "@types/react": "18.2.8",
+    "@types/react-dom": "18.2.4",
+    "autoprefixer": "10.4.14",
+    "eslint": "8.42.0",
+    "eslint-config-next": "13.4.4",
+    "framer-motion": "^10.12.16",
+    "lucide-react": "^0.544.0",
+    "next": "13.4.4",
+    "postcss": "8.4.24",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwindcss": "3.3.2",
+    "typescript": "5.1.3",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/uuid": "^9.0.1"
+  }
+}
+</file>
+
+<file path="postcss.config.js">
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+</file>
+
+<file path="README.md">
+This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+
+[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+
+The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+
+This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+</file>
+
+<file path="tailwind.config.js">
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'gradient-conic':
+          'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+      },
+    },
+  },
+  plugins: [],
+}
+</file>
+
+<file path="tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules"]
+}
+</file>
+
+</files>
